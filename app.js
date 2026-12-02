@@ -13,7 +13,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const chatObs=new IntersectionObserver(es=>{if(es[0].isIntersecting){[...document.querySelectorAll('.bub')].forEach((b,i)=>setTimeout(()=>b.classList.add('in'),i*650));chatObs.disconnect()}},{threshold:.3});
 chatObs.observe($('#chat'));
 // Galeri foto
-document.querySelectorAll('[data-f]').forEach(im=>{if(window.PF&&PF[im.dataset.f])im.src=PF[im.dataset.f]});
 const GP=[...document.querySelectorAll('.gp')];let pi=0;
 const showP=i=>{pi=(i+GP.length)%GP.length;GP.forEach((g,j)=>g.classList.toggle('on',j===pi));
  $('#cap').textContent=GP[pi].dataset.cap+' · '+(pi+1)+'/'+GP.length;document.querySelectorAll('#seg i').forEach((x,j)=>x.classList.toggle('on',j===pi))};

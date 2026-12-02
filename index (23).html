@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal Kenalan Deruz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body class="lock">
+<div class="prog" id="prog"></div>
+<div class="env" id="env">
+  <div class="env-in">
+    <p>Ada surat buat kamu…</p>
+    <button class="envelope" id="envBtn" aria-label="Buka surat">
+      <span class="letter">Halo Mirsa,<br>boleh kenalan?</span>
+      <span class="front"></span><span class="flap"></span><span class="seal">D</span>
+      <span class="to">Untuk: Mirsa · Dari: Deruz</span>
+    </button>
+    <div class="tapme">Tap amplopnya buat buka</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="topbar"><div><div class="hand" style="font-size:24px">dari Deruz, buat Mirsa</div><h1>Proposal Kenalan</h1></div><span class="star" aria-hidden="true"></span></div>
+  <div class="pcard">
+    <img class="gp on" src="foto1.jpg" alt="Mirror selfie Deruz pakai jaket merah, celana pendek hitam, dan sneakers" data-cap="Versi santai" style="object-position:50% 20%">
+    <img class="gp" src="foto2.jpg" alt="Deruz main futsal pakai jersey biru, jalan di samping bola" data-cap="Main futsal" style="object-position:50% 50%" loading="lazy">
+    <img class="gp" src="foto3.jpg" alt="Deruz lagi menggiring bola waktu main futsal" data-cap="Lagi giring bola" style="object-position:50% 50%" loading="lazy">
+    <img class="gp" src="foto4.jpg" alt="Deruz pakai kaos SALING.id lagi ngajarin anak-anak bikin kerajinan dari botol bekas" data-cap="Workshop daur ulang di SALING.id" style="object-position:50% 0%" loading="lazy">
+    <button class="tz l" id="tzl" aria-label="Foto sebelumnya"></button><button class="tz r" id="tzr" aria-label="Foto berikutnya"></button>
+    <div class="seg" id="seg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="cap" id="cap"></div>
+    <div class="badge"><b>♥</b> Niat 100%</div>
+    <div class="pinfo">
+      <h2>Deruz, 33</h2>
+      <div class="loc">Yogyakarta · sejam-an dari Solo</div>
+      <div class="acts">
+        <button class="act" id="nope" aria-label="Lewati"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <button class="act play" id="open" aria-label="Buka proposal">Buka</button>
+        <button class="act love" id="like" aria-label="Suka"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="chips"><span class="chip on">Digital</span><span class="chip">Branding</span><span class="chip">Lingkungan</span><span class="chip on">Bisnis</span><span class="chip">Social media</span><span class="chip">Event</span><span class="chip on">Futsal</span></div>
+</header>
+<div class="toast" id="toast" role="status"></div>
+
+<section class="band" id="kenalan"><div class="wrap">
+  <h2>Kenalan dulu, sebelum ngobrol serius</h2>
+  <div class="chat" id="chat">
+    <div class="bub">Halo, aku Deruz.</div>
+    <div class="bub">Eh tapi itu bukan nama asli sih. Nama asliku <b>Dede Ruslan</b>.</div>
+    <div class="bub">Lahir 19 Juli 1993. Udah tua ya? Hahaha… engga deng, masih muda.</div>
+    <div class="bub">Asli Sukabumi, tapi sekarang udah tinggal dan kerja di <b>Yogyakarta</b>.</div>
+    <div class="bub">Kesibukanku sekarang ada di beberapa tempat. Yang terakhir itu kerjaan sebelumnya ya:</div>
+  </div>
+  <div class="jobs rv">
+    <div class="job love"><small>Yang dari hati</small><b>CEO &amp; Founder SALING.id</b>Sahabat Lingkungan, NGO yang ngurusin daur ulang dan lingkungan.</div>
+    <div class="job hl"><small>Di Jogja</small><b>Brand Representative</b>Juicenation, di Yogyakarta.</div>
+    <div class="job"><small>Lagi dibangun</small><b>digitalin</b>Bisnis digital yang lagi aku rintis sendiri.</div>
+    <div class="job"><small>Freelance</small><b>Dmollis</b>Ngurusin social media toko cokelat artisan di Jogja.</div>
+    <div class="job"><small>Freelance</small><b>SmartMomVestor</b>Ngurusin personal branding klien dari Singapura.</div>
+    <div class="job past"><small>Sebelumnya · 6 tahun</small><b>Project Leader</b>PT Nojorono Tobacco International. Yang familiar sama Clas Mild, atau event-nya Authenticity.</div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Aku dalam angka</h2>
+  <div class="stats" id="stats">
+    <div class="stat"><b data-n="33">0</b><span>tahun, masih muda kok</span></div>
+    <div class="stat"><b data-n="5">0</b><span>kesibukan, tapi waktu buat kamu tetap ada</span></div>
+    <div class="stat"><b data-n="11">0</b><span>tahun sendiri, udah cukup lah ya</span></div>
+    <div class="stat"><b data-n="1">0</b><span>niat: serius</span></div>
+  </div>
+</div></section>
+
+<section class="band bio"><div class="wrap rv">
+  <h2>Biodata singkat</h2>
+  <p class="lead">Versi "formulir"-nya, biar lengkap.</p>
+  <div class="facts">
+    <div class="fact"><small>Nama lengkap</small><b>Dede Ruslan</b></div>
+    <div class="fact"><small>Lahir</small><b>Sukabumi, 19 Juli 1993</b></div>
+    <div class="fact"><small>Asal</small><b>Sukabumi</b></div>
+    <div class="fact"><small>Sekarang tinggal di</small><b>Yogyakarta</b></div>
+    <div class="fact"><small>Zodiak</small><b>Cancer</b></div>
+    <div class="fact"><small>Status</small><b>Si bungsu yang masih sendiri</b></div>
+  </div>
+  <h3>Jejak sekolah</h3>
+  <ul class="school">
+    <li>SDN Cidadap 2</li><li>SMPN 2 Kota Sukabumi</li><li>SMA Plus Al-Ittihad Boarding School</li>
+    <li>AMIK Citra Buana Indonesia</li><li>Institut Manajemen Wiyata Indonesia</li>
+  </ul>
+  <div class="fact" style="margin-top:14px;background:#fff;color:var(--lime-ink)"><small>Riwayat hubungan</small>Terakhir pacaran tahun 2015, jadi udah lebih dari 10 tahun sendiri. Gak pernah ada riwayat selingkuh, dan InsyaAllah gak akan ngecewain.</div>
+</div></section>
+
+<section class="band"><div class="wrap rv">
+  <h2>Keluargaku</h2>
+  <p class="lead">Keluarga nenek cukup besar, tapi keluarga inti aku gak terlalu. Tap satu-satu ya.</p>
+  <div class="fam" id="fam"></div>
+  <div class="note" id="note" aria-live="polite">Pilih salah satu di atas.</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Cancer × Taurus?</h2>
+  <div class="zod">
+    <div class="sign" style="background:var(--panel2)"><small>Aku</small><b>Cancer</b>19 Juli · elemen air</div>
+    <div class="x" aria-hidden="true">+</div>
+    <div class="sign" style="background:var(--coral)"><small>Kamu</small><b id="zname">Taurus?</b><span id="zel">kalau gak salah</span></div>
+  </div>
+  <p style="margin-top:16px"><b>Kamu Taurus kan, Mirsa?</b></p>
+  <div class="cta" style="margin-top:6px"><button class="btn dark" id="zy" type="button">Iya, bener</button><button class="btn ghost" id="zn" type="button">Bukan, salah</button></div>
+  <div id="zpick" hidden style="margin-top:12px"><label for="zsel"><b>Yah, sok tahu ya aku. Zodiak kamu apa?</b></label><select id="zsel"></select></div>
+  <div class="panel" id="zout" aria-live="polite" style="margin-top:14px">Jawab dulu dong, biar aku gak salah ramal.</div>
+  <p class="tiny" style="margin-top:8px">Ini buat seru-seruan aja ya. Yang nentuin cocok atau enggak tetap kita sendiri.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Kenapa pakai proposal?</h2>
+  <p>Proposal ini aku buat karena niatnya serius, dan pengen kenalan dengan cara yang sedikit beda. Jujur, kita kenalnya baru dari sosial media, tapi gak tau kenapa rasa yang lebih ini muncul.</p>
+  <p>Mungkin kelihatan aneh atau maksa banget. Tapi kata beberapa sumber, hal baik itu harus disegerakan. Tujuannya juga bukan sekadar kenal terus selesai, tapi menjalin hubungan yang panjang.</p>
+  <p>Di bawah ini ada visi, misi, prinsip, dan rencana aku dalam berhubungan. Biar kamu kenal aku lebih dalam.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Visi &amp; misi</h2>
+  <div class="visi"><small>Visi</small>Menjalin hubungan yang serius, kalau Allah ngeridhoin, sampai ke jenjang pernikahan.</div>
+  <p class="lead">Misi ada 5. Tap kartunya buat buka.</p>
+  <div class="misi" id="misi"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Prinsip hubungan</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+  <div class="pull">Satu prinsip lagi: <b>aku gak akan ngelarang pasanganku dekat sama siapa pun.</b> Kalau aku bisa bikin pasanganku nyaman, dia gak bakal nyari nyaman di tempat lain. Jadi tugasku ya terus berusaha bikin kamu nyaman.</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Rencana ke depan</h2>
+  <div class="road">
+    <div class="stage">
+      <small>Fase awal</small>
+      <h3>Saling kenal lebih dalam</h3>
+      <ul>
+        <li>Ngobrolin do &amp; don't masing-masing</li>
+        <li>Ngobrolin visi misi hubungan</li>
+        <li>Saling bantu dan support apa yang lagi dikejar</li>
+        <li>Bikin challenge mingguan/bulanan biar ada goals bareng</li>
+      </ul>
+      <p style="margin-top:12px"><b>Coba pilih challenge yang kamu mau:</b></p>
+      <div class="chal" id="chal"></div>
+      <p class="tiny" style="margin-top:6px">Ini cuma contoh. Nanti challenge-nya kita susun bareng.</p>
+    </div>
+    <div class="stage">
+      <small>Fase menengah</small>
+      <h3>Ngomongin masa depan</h3>
+      <ul>
+        <li>Rencana menikah 1–2 tahun ke depan, dengan catatan semuanya udah siap</li>
+        <li>Ngobrolin hubungan jangka panjang</li>
+        <li>Nyusun rencana setelah menikah</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap rv">
+  <h2>Green flag check</h2>
+  <p class="lead">Ini yang bisa aku janjiin. Tap yang menurutmu penting.</p>
+  <div class="flags" id="flags"></div>
+  <div class="meter"><div id="meter"></div></div>
+  <div class="verdict" id="verdict" aria-live="polite"></div>
+</div></section>
+
+<section class="band you" id="giliran"><div class="wrap">
+  <h2>Sekarang giliran kamu</h2>
+  <p class="lead">Gak wajib, tapi kalau mau, isi sedikit biar aku juga kenal kamu. Jawabannya langsung jadi pesan WhatsApp.</p>
+  <div class="q"><b>Aku panggil kamu siapa?</b><input type="text" id="nama" value="Mirsa" placeholder="Nama panggilan kamu" autocomplete="given-name"></div>
+  <div id="qs"></div>
+  <b>Pesannya jadi gini:</b>
+  <div class="preview" id="preview"></div>
+  <div class="cta"><a class="btn dark" id="wa" href="#" target="_blank" rel="noopener">Kirim lewat WhatsApp</a><button class="btn ghost" id="copy" type="button">Salin pesan</button></div>
+  <p class="tiny" id="copied" style="margin-top:8px;color:#3b2f6b"></p>
+</div></section>
+
+<section class="band end"><div class="wrap rv">
+  <h2>Semoga proposal ini gak aneh. Hehehe.</h2>
+  <p class="lead">Kamu di Solo, aku di Jogja. Deket kok, tinggal naik KRL. Makasih udah baca sampai sini, Mirsa. Jadi, gimana?</p>
+  <div class="cta" style="justify-content:center">
+    <a class="btn lime" id="yes" href="#" target="_blank" rel="noopener">Boleh, kita ngobrol</a>
+    <button class="btn ghost" id="wait" type="button">Aku mikir dulu ya</button>
+  </div>
+  <p class="reply" id="reply" aria-live="polite"></p>
+  <p class="hand" style="margin-top:22px">Salam kenal,</p>
+  <svg class="sig rv" id="sig" viewBox="0 0 300 110" aria-label="Tanda tangan Deruz"><text x="150" y="85" text-anchor="middle">Deruz</text></svg>
+  <p>WhatsApp: <span class="num">0851-5794-2880</span></p>
+</div></section>
+
+<footer>Dibuat dengan niat baik oleh Deruz, Yogyakarta.</footer>
+
+
+</body>
+</html>

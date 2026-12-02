@@ -189,4 +189,3 @@ body.lock{overflow:hidden}
 .rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
 @media(min-width:900px){.band{padding:10px 24px}}
 @media(prefers-reduced-motion:reduce){.star,.tapme{animation:none}.sig text{stroke-dashoffset:0;fill:#fff}.envelope *{transition:none}.rv,.bub{opacity:1;transform:none;transition:none}.flip>div{transition:none}}
-     
